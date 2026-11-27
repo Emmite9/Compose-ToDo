@@ -40,7 +40,7 @@ android {
     defaultConfig {
         minSdkVersion project.ext.minSdkVersion
         targetSdkVersion project.ext.targetSdkVersion
-        applicationId project.ext.emmite
+        applicationId 'com.emmitetodolist'
         versionCode project.ext.versionCode
         versionName project.ext.versionName
         compileSdk project.ext.compileSdkVersion
