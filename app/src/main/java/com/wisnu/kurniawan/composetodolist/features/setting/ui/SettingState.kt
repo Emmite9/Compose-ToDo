@@ -1,7 +1,7 @@
 package com.wisnu.kurniawan.composetodolist.features.setting.ui
 
 import androidx.compose.runtime.Immutable
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 
 @Immutable
 data class SettingState(

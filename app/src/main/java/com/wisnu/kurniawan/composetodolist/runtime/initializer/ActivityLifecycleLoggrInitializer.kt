@@ -1,9 +1,9 @@
-package com.wisnu.kurniawan.composetodolist.runtime.initializer
+package com.wisnu.kurniawan.emmitetodolist.Runtime.initializer
 
 import android.content.Context
 import androidx.startup.Initializer
 import com.wisnu.foundation.liblifecycleloggr.ActivityLifecycleLoggr
-import com.wisnu.kurniawan.composetodolist.runtime.ComposeToDoListApp
+import com.wisnu.kurniawan.emmitetodolist.Runtime.ComposeToDoListApp
 
 class ActivityLifecycleLoggrInitializer : Initializer<ActivityLifecycleLoggr> {
     override fun create(context: Context): ActivityLifecycleLoggr {

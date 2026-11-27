@@ -14,7 +14,7 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.google.accompanist.systemuicontroller.rememberSystemUiController
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 import com.wisnu.kurniawan.composetodolist.model.Theme
 
 val LightColorPalette = lightColorScheme(

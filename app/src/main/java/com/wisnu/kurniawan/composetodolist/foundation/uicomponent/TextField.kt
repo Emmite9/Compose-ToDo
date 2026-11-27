@@ -41,7 +41,7 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 import com.wisnu.kurniawan.composetodolist.foundation.theme.AlphaDisabled
 
 const val MAX_TEXT_FIELD_CHARACTER = 255

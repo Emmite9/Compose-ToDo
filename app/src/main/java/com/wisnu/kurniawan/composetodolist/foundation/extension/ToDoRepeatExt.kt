@@ -1,6 +1,6 @@
 package com.wisnu.kurniawan.composetodolist.foundation.extension
 
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 import com.wisnu.kurniawan.composetodolist.model.ToDoRepeat
 
 fun ToDoRepeat.displayable(): Int {

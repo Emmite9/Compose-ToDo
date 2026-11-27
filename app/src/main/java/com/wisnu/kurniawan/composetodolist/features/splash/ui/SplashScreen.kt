@@ -3,9 +3,9 @@ package com.wisnu.kurniawan.composetodolist.features.splash.ui
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
 import com.wisnu.kurniawan.composetodolist.foundation.viewmodel.HandleEffect
-import com.wisnu.kurniawan.composetodolist.runtime.navigation.AuthFlow
-import com.wisnu.kurniawan.composetodolist.runtime.navigation.HomeFlow
-import com.wisnu.kurniawan.composetodolist.runtime.navigation.MainFlow
+import com.wisnu.kurniawan.emmitetodolist.Runtime.navigation.AuthFlow
+import com.wisnu.kurniawan.emmitetodolist.Runtime.navigation.HomeFlow
+import com.wisnu.kurniawan.emmitetodolist.Runtime.navigation.MainFlow
 
 @Composable
 fun SplashScreen(

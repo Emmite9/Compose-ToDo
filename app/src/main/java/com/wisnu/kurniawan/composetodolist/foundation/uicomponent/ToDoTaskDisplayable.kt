@@ -12,7 +12,7 @@ import com.wisnu.foundation.coredatetime.isSameHour
 import com.wisnu.foundation.coredatetime.isSameMinute
 import com.wisnu.foundation.coredatetime.isTomorrow
 import com.wisnu.foundation.coredatetime.isYesterday
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 import com.wisnu.kurniawan.composetodolist.foundation.extension.displayable
 import com.wisnu.kurniawan.composetodolist.foundation.extension.ellipsisAt
 import com.wisnu.kurniawan.composetodolist.foundation.extension.isExpired

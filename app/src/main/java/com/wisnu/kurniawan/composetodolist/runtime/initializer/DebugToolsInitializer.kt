@@ -1,4 +1,4 @@
-package com.wisnu.kurniawan.composetodolist.runtime.initializer
+package com.wisnu.kurniawan.emmitetodolist.Runtime.initializer
 
 import android.content.Context
 import androidx.startup.Initializer

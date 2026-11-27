@@ -35,12 +35,12 @@ ext.codeCoverage = [
 ]
 
 android {
-    namespace 'com.wisnu.kurniawan.composetodolist'
+    namespace 'com.emmite.todolist'
 
     defaultConfig {
         minSdkVersion project.ext.minSdkVersion
         targetSdkVersion project.ext.targetSdkVersion
-        applicationId project.ext.appId
+        applicationId project.ext.emmite
         versionCode project.ext.versionCode
         versionName project.ext.versionName
         compileSdk project.ext.compileSdkVersion

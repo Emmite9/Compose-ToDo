@@ -6,10 +6,10 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
-        android:name="com.wisnu.kurniawan.composetodolist.runtime.ComposeToDoListApp"
+        android:name="com.wisnu.kurniawan.emmitetodolist.Runtime.ComposeToDoListApp"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="${APP_NAME}"
+        android:label="${Emmite}"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppSplash">
@@ -63,11 +63,11 @@
             android:exported="false"
             tools:node="merge">
             <meta-data
-                android:name="com.wisnu.kurniawan.composetodolist.runtime.initializer.DebugToolsInitializer"
+                android:name="com.wisnu.kurniawan.emmitetodolist.Runtime.initializer.DebugToolsInitializer"
                 android:value="androidx.startup" />
 
             <meta-data
-                android:name="com.wisnu.kurniawan.composetodolist.runtime.initializer.ActivityLifecycleLoggrInitializer"
+                android:name="com.wisnu.kurniawan.emmitetodolist.Runtime.initializer.ActivityLifecycleLoggrInitializer"
                 android:value="androidx.startup" />
         </provider>
     </application>

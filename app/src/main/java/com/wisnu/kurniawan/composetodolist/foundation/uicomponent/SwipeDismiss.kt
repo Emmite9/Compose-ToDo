@@ -41,7 +41,7 @@ import com.airbnb.lottie.compose.LottieAnimation
 import com.airbnb.lottie.compose.LottieCompositionSpec
 import com.airbnb.lottie.compose.rememberLottieAnimatable
 import com.airbnb.lottie.compose.rememberLottieComposition
-import com.wisnu.kurniawan.composetodolist.R
+import com.wisnu.kurniawan.emmitetodolist.R
 import com.wisnu.kurniawan.composetodolist.foundation.uiextension.drawGrowingCircle
 import com.wisnu.kurniawan.composetodolist.foundation.uiextension.guide
 import com.wisnu.kurniawan.composetodolist.foundation.uiextension.guide2
